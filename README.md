@@ -1,10 +1,10 @@
 # About Me – Kavi Pragathi SP
 
-## 1. Introduction
+## Introduction
 
 Hi! My name is Kavi Pragathi SP, and I am from Chennai, Tamil Nadu. I am currently a first-year Computer Science and Engineering student at Saveetha Engineering College.
 
-## 2. My Personality
+## My Personality
 
 I would describe myself as a curious, creative and enthusiastic person who enjoys exploring new things. I like keeping things simple, trying out different ideas and finding inspiration in everyday life. I believe there is always something new to learn and experience.
 
@@ -12,7 +12,7 @@ I am someone who enjoys having my own space and doing things at my own pace. I l
 
 I may sometimes overthink things, but I always try to learn from my experiences and improve myself.
 
-## 3. My Education
+## My Education
 
 I am pursuing a degree in Computer Science and Engineering because I find technology interesting and enjoy understanding how things work.
 
@@ -28,7 +28,7 @@ Some of the subjects I am currently learning include:
 
 Among these, I particularly enjoy the creative side of programming, especially web development and designing simple websites.
 
-## 4. My Interests and Hobbies
+## My Interests and Hobbies
 
 Apart from academics, I have quite a few things I enjoy doing in my free time.
 
@@ -39,7 +39,7 @@ Apart from academics, I have quite a few things I enjoy doing in my free time.
 - I love building simple and cute websites. I enjoy experimenting with colours, layouts, fonts and small design details to make websites look beautiful.
 - I also love the idea of creating cozy and cute games. I enjoy imagining small interactive worlds that feel relaxing, fun and welcoming.
 
-## 5. My Creative Side
+## My Creative Side
 
 I have a special interest in combining creativity with technology. I enjoy making things that are not only functional but also visually appealing.
 
@@ -47,7 +47,7 @@ I am particularly drawn to cute designs, soft colour palettes, minimal layouts a
 
 I find it exciting when an idea in my head slowly turns into something I can actually create and use.
 
-## 6. My Strengths
+## My Strengths
 
 Some of the qualities I value in myself are:
 
@@ -61,7 +61,7 @@ I believe there is always room for improvement. Sometimes, I tend to overthink s
 
 I also want to become more confident in communication, manage my time better and step out of my comfort zone more often. I hope to work on these areas as I gain new experiences.
 
-## 8. My Role Model 
+## My Role Model 
 
 My role model is Ada Lovelace, who is widely recognized as the first computer programmer.
 
@@ -69,7 +69,7 @@ I admire her intelligence, imagination and contribution to the field of computin
 
 Her story reminds me that creativity and logical thinking can go hand in hand. She motivates me to explore technology, think differently and believe in my ideas.
 
-## 9. My Short-Term Goals
+## My Short-Term Goals
 
 My current goals are to:
 
@@ -81,7 +81,7 @@ My current goals are to:
 - Participate in college activities and technical events.
 - Gain more practical experience.
 
-## 10. My Long-Term Goals
+## My Long-Term Goals
 
 My long-term goal is to build a successful career in the technology field. I would love to become a skilled professional while continuing to explore my creative interests.
 
@@ -89,7 +89,7 @@ I hope to work on interesting projects, create things that people enjoy using an
 
 Apart from my professional goals, I want to become financially independent, support my family, travel to different places, explore new cultures and make lots of beautiful memories.
 
-## 11. My Values
+## My Values
 
 A few things I consider important in life are:
 
@@ -100,7 +100,7 @@ A few things I consider important in life are:
 - **Gratitude:** Appreciating the people and little things that make life special.
 - **Authenticity:** Being myself without feeling the need to fit into everyone's expectations.
 
-## 12. My Vision for the Future
+## My Vision for the Future
 
 I imagine myself becoming an independent, confident and successful person who enjoys what she does.
 
@@ -110,7 +110,7 @@ At the same time, I want to enjoy life outside work. I picture myself travelling
 
 I don't want my life to be only about work and achievements. I want to have a good balance between my career, personal interests, relationships and happiness.
 
-## 13. My Personal Motto
+## My Personal Motto
 
 *"Find inspiration in little things, create what you love and enjoy the journey."*
 
