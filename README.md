@@ -125,3 +125,9 @@ I am still figuring out many things about myself, and I think that is what makes
 Whether it is listening to music, visiting a café, scrolling through Pinterest, reading an interesting article or spending hours making a cute little website or game, I enjoy having things that make me happy and inspire me.
 
 I hope to keep exploring, creating and growing while building a future that I can genuinely be proud of. Most importantly, I want to enjoy the journey instead of focusing only on the destination.
+
+## Connect With Me
+
+- [LinkedIn](www.linkedin.com/in/kavi-pragathi-s-p-200ba7425)
+- [Pinterest](https://pin.it/5vZMxru71)
+  
